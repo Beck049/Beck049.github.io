@@ -1,0 +1,1 @@
+import{_ as e,o as a,c as o,t as s}from"./index-Dw7y_6Ut.js";const c={props:{name:{type:String,required:!0}}},n={class:"tag-container"};function r(_,i,t,p,d,f){return a(),o("div",n,s(t.name),1)}const l=e(c,[["render",r],["__scopeId","data-v-b9d86fc9"]]);export{l as T};
