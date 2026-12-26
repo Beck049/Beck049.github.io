@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="stylesheet" href="./css/fornac.css" />
+    <title>RNA secondary structure</title>
+  </head>
+  <body>
+    <div id="rna-structure"></div>
+    <script src="./vendor/jquery.min.js"></script>
+    <script src="./vendor/d3.min.js"></script>
+    <script src="./vendor/fornac.js"></script>
+    <script>
+      let container
+      // iframe 載入完成後，外層 Vue 元件會呼叫這個函式繪圖。
+      window.renderStructure = (sequence, structure, circular) => {
+        if (container) {
+          container.clearNodes()
+        } else {
+          container = new FornaContainer('#rna-structure', { applyForce: true })
+        }
+        container.addRNA(structure, { sequence, circular, name: 'mRNA' })
+      }
+    </script>
+  </body>
+</html>
