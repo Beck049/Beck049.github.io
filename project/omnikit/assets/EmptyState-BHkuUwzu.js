@@ -1,0 +1,1 @@
+import{H as e,K as t,Q as n,V as r,et as i,mt as a,z as o}from"./index-DfDBQhbU.js";var s={class:`empty-state`},c={key:0},l=t({__name:`EmptyState`,props:{title:{},description:{}},setup(t){return(l,u)=>(n(),e(`div`,s,[o(`h2`,null,a(t.title),1),t.description?(n(),e(`p`,c,a(t.description),1)):r(``,!0),i(l.$slots,`default`)]))}});export{l as t};

@@ -1,1 +1,0 @@
-import{r as e}from"./useTask-BGmwNdD-.js";async function t(){try{return await navigator.clipboard.readText()}catch{throw new e(`clipboard`)}}async function n(t){try{await navigator.clipboard.writeText(t)}catch{throw new e(`clipboard`)}}export{n,t};
